@@ -1,9 +1,5 @@
-<h1 align="center">Hi, I'm Samuele 👋</h1>
-
-<h3 align="center">Full Stack Developer | Python & Agentic AI</h3>
-
-<p align="center">
-Building modern web applications and exploring intelligent software solutions.
+<p align= 'center'>
+<img src= "./github-banner.png" width="100%" alt="Samuele Capellino-Full Stack Developer and Agentic AI"/>
 </p>
 
 ---
